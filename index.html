@@ -122,6 +122,29 @@ h1,h2,h3{line-height:1.2}
  .localphoto{height:220px}
  .btn-outline{margin:10px 0 0}
  .lead{font-size:1rem}
+}  /* Ajuste definitivo del banner en celulares */
+@media (max-width: 600px) {
+  .hero-mobile {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .hero-mobile .container {
+    width: 100%;
+    max-width: none;
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  .hero-mobile-photo {
+    display: block;
+    width: calc(100% + 44px);
+    max-width: none;
+    height: auto;
+    margin: -26px -22px 18px;
+    border-radius: 0;
+    object-fit: contain;
+  }
 }
 </style>
 </head>

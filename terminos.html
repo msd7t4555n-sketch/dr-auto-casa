@@ -10,7 +10,31 @@ h1{font-size:2rem;line-height:1.2;margin:0 0 10px}h2{color:var(--navy);font-size
 p,li{font-size:1rem}a{color:var(--blue)}.meta{color:var(--muted);font-size:.92rem}
 .btn{display:inline-block;background:var(--gold);color:#172c40;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:700;margin-top:8px}
 footer{color:var(--muted);text-align:center;padding:25px 15px;font-size:.9rem}
-</style></head><body>
+/* Refinamiento visual de portada para celulares */
+@media (max-width: 560px) {
+  .hero {
+    padding: 0;
+  }
+
+  .hero .container {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .heroimg {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    object-fit: contain;
+    object-position: center;
+    margin: 0;
+    border-radius: 0;
+  }
+}</style></head><body>
 <header><div class="wrap"><div class="brand">DR. AUTO &amp; CASA</div><div class="tag">Veracruz · Boca del Río | Servicio que da confianza</div></div></header>
 
 <nav><div class="wrap nav">
